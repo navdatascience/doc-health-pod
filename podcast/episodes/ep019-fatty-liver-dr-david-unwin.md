@@ -1,0 +1,33 @@
+# Health Tidbits — Episode 19: The Sugar Hiding in Your Liver — Dr David Unwin on Fatty Liver
+
+- **Published:** 2026-12-09
+- **Duration:** 5 min 5 sec
+- **Audio:** [ep019-fatty-liver-dr-david-unwin.mp3](ep019-fatty-liver-dr-david-unwin.mp3)
+- **Hosts:** Mimi and Alex
+- **Source episode:** [Fatty Liver Expert: The Toxic Ingredient Silently Filling Your Liver With Fat - Dr David Unwin](../../episodes/diary-of-a-ceo/fatty-liver-expert-the-toxic-ingredient-silently-filling-your-liver-wi-zc8Nh4TMB1s.md) (The Diary Of A CEO)
+- **Source video:** https://www.youtube.com/watch?v=zc8Nh4TMB1s
+
+## What this episode covers
+
+- The fatty liver mechanism: glucose beyond what you burn becomes fat in the belly and liver, driving insulin resistance, then pancreas fat and type 2 diabetes — roughly ten silent years before diagnosis.
+- Prevalence: about a third of people in the developed world have fatty liver, and roughly a third of people with type 2 diabetes do not know they have it.
+- Teaspoon-of-sugar glycaemic equivalents: cornflakes eight, a large baked potato nine, a ripe banana six, and 150 grams of boiled white rice ten — the highest on his table.
+- Fructose is processed in the liver into fat; high blood sugar damages the arterial lining (glycocalyx) within as little as six hours in research he cites.
+- Early reversal in his practice: ninety three percent of pre-diabetic patients normalised on low-carb, about seventy three percent caught early in type 2 diabetes, falling to about fifty percent after delay; one hundred and fifty seven drug-free remissions.
+- The string test: your waist should be less than half your height.
+- The GRIN behaviour-change model (Goals, Resources, Increments, Notice) and the danger of carb creep after remission.
+- Caution: the remission rates come from his own single-practice, self-selected cohort, not a randomised trial; teaspoon figures are glycaemic-load equivalents, not literal sugar; mainstream guidance emphasises total energy excess as the primary driver of liver fat.
+
+## Script
+
+Mimi: Welcome to Health Tidbits, where we distill the best ideas from the Doctor Health Podcast Library into a few focused minutes. Today we are mining an episode of The Diary Of A CEO with Doctor David Unwin, a general practitioner in the north of England since nineteen eighty six, who has type two diabetes himself and is known for drug free remission through low carbohydrate diets.
+Alex: And his central warning is about an organ most of us never think about until it is in trouble. The liver. About a third of people in the developed world have fatty liver, he says, and roughly a third of all people with type two diabetes do not know they have it, because they have never been tested.
+Mimi: His first idea explains how that fat gets there. Insulin pushes blood glucose into cells for energy. Glucose eaten beyond what you burn is converted to fat, in the belly and in the liver. Fatty liver then causes insulin resistance, so the pancreas produces more insulin to compensate. And once fat also builds up in the pancreas, insulin production collapses, and type two diabetes follows. He cites Professor Roy Taylor's framing of roughly ten silent years of fatty liver before diagnosis.
+Alex: So the disease is quiet for a decade before it has a name. His second idea makes the sugar in everyday food visible. He uses teaspoons of sugar as equivalents, based on the glycaemic load of a typical serving. A bowl of cornflakes with no frosting equals eight teaspoons. A large baked potato equals nine. A ripe banana equals six. And one hundred and fifty grams of boiled white rice equals ten teaspoons, the highest on his table.
+Mimi: And he singles out fructose. Fructose is processed in the liver and converted into lipids, which is fat. That, he argues, is a direct route to liver fat. High blood sugar also damages the glycocalyx, the non stick lining of arteries, within as little as six hours in research he cites, and that damage is cumulative.
+Alex: His third idea is the hopeful one. Caught early, this process can reverse. In his own practice data since two thousand and thirteen, ninety three percent of pre diabetic patients who went low carbohydrate returned to completely normal blood sugar. Caught early in type two diabetes, the figure was about seventy three percent. Wait roughly five more years, and it falls to about fifty percent. He says he has achieved one hundred and fifty seven drug free remissions, and patients with a decade of abnormal liver function often saw it improve by a third to a half within weeks of cutting carbohydrates.
+Mimi: His fourth idea is a test you can do at home tonight. Your waist should be less than half your height. Cut a piece of string to your height, halve it, and it should fit around the widest part of your belly. Belly fat, he argues, is more worrying than fat on your legs or arms, and what people call the dad bod has been wrongly normalised.
+Alex: His fifth idea is about change itself, from his wife Jen, a clinical health psychologist. Her model is called GRIN. Goals, a specific picture of your preferred future. Resources, what has worked for you before. Increments, one small realistic step. And Notice, paying attention to what you feel when things go well. It replaces guilt with hope, because relapse, he warns, is dangerous. One patient who had reached remission drifted back, what he calls carb creep, and returned with complications so severe that two toes had to be amputated, before getting back into remission with support.
+Mimi: A quick caution, as always. Those remission rates, ninety three, seventy three, and fifty percent, come from his own single practice, with patients who chose the programme. They are not from a randomised controlled trial, so they may not represent everyone. The teaspoon figures describe blood glucose impact for specific servings, not literal sugar content. And mainstream guidance still emphasises total excess energy as the primary driver of liver fat, not fructose alone.
+Alex: So here is today's one concrete takeaway. Do the string test tonight. Measure your height with a piece of string, fold it in half, and check it against your waist. If it does not meet, pick one increment this week, swap one high sugar equivalent staple, like that bowl of white rice, for a lower one, and notice how you feel when you do it.
+Mimi: Beautifully put. The full transcript and analysis of Doctor David Unwin's conversation on The Diary Of A CEO are waiting in the Doctor Health Podcast Library, linked in the show notes. Thanks for listening to Health Tidbits. We will see you tomorrow.
