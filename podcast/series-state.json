@@ -21,7 +21,8 @@
   "zc8Nh4TMB1s",
   "YYMBB7H1BPY",
   "ejiePMck88s",
-  "pXlMKzcZlwM"
+  "pXlMKzcZlwM",
+  "YWtIfwQT9b0"
  ],
  "episodes": [
   {
@@ -243,6 +244,16 @@
    "number": 22,
    "source_video_id": "pXlMKzcZlwM",
    "title": "Woke Up at 3AM? Do Not Do This — Dr Michael Breus on Getting Back to Sleep"
+  },
+  {
+   "audio": "podcast/episodes/ep023-protein-planning-dr-lakshmi-sundar.mp3",
+   "audio_url": "https://muse.ai/podcasts/media/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e/ep-de3d0d2b-7b6e-4428-9458-4b0f2b4a89d4.mp3",
+   "date": "2026-12-13",
+   "duration_secs": 319,
+   "notes": "podcast/episodes/ep023-protein-planning-dr-lakshmi-sundar.md",
+   "number": 23,
+   "source_video_id": "YWtIfwQT9b0",
+   "title": "Protein Is a Planning Problem — Dr Lakshmi Sundar"
   }
  ],
  "feed_format": "Daily AI Drop pattern: repo feed.xml enclosures use muse.ai media URLs; registry in podcast/episodes.json",
@@ -258,7 +269,7 @@
  ],
  "muse_feed_id": "b60b1ed2-543c-4352-b959-023166e8181e",
  "muse_feed_url": "https://muse.ai/podcasts/feed/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e",
- "next_episode_number": 23,
+ "next_episode_number": 24,
  "series": "Health Tidbits",
  "series_id": "health-tidbits-daily",
  "target_minutes": "4-5"
