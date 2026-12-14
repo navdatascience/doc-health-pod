@@ -22,7 +22,8 @@
   "YYMBB7H1BPY",
   "ejiePMck88s",
   "pXlMKzcZlwM",
-  "YWtIfwQT9b0"
+  "YWtIfwQT9b0",
+  "nJmkZMv85Cw"
  ],
  "episodes": [
   {
@@ -254,6 +255,16 @@
    "number": 23,
    "source_video_id": "YWtIfwQT9b0",
    "title": "Protein Is a Planning Problem — Dr Lakshmi Sundar"
+  },
+  {
+   "audio": "podcast/episodes/ep024-silent-decade-karan-sarin.mp3",
+   "audio_url": "https://muse.ai/podcasts/media/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e/ep-d4924cf7-6ef7-4b18-9530-4610c972fe2e.mp3",
+   "date": "2026-12-14",
+   "duration_secs": 314,
+   "notes": "podcast/episodes/ep024-silent-decade-karan-sarin.md",
+   "number": 24,
+   "source_video_id": "nJmkZMv85Cw",
+   "title": "The Silent Decade — Karan Sarin on Insulin Resistance"
   }
  ],
  "feed_format": "Daily AI Drop pattern: repo feed.xml enclosures use muse.ai media URLs; registry in podcast/episodes.json",
@@ -269,7 +280,7 @@
  ],
  "muse_feed_id": "b60b1ed2-543c-4352-b959-023166e8181e",
  "muse_feed_url": "https://muse.ai/podcasts/feed/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e",
- "next_episode_number": 24,
+ "next_episode_number": 25,
  "series": "Health Tidbits",
  "series_id": "health-tidbits-daily",
  "target_minutes": "4-5"
