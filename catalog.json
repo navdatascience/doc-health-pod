@@ -1,12 +1,22 @@
 {
-  "generated": "2026-11-25",
-  "total": 374,
+  "generated": "2026-12-16",
+  "total": 375,
   "counts": {
-    "dr-pal": 102,
+    "dr-pal": 103,
     "raj-shamani": 105,
     "diary-of-a-ceo": 167
   },
   "episodes": [
+    {
+      "id": "tvJy6kKCXKg",
+      "title": "Trauma, Sex & Marriage: Conversations We Need to Have | Dr Pal ft. Sex Therapist Neha Bhat",
+      "source": "dr-pal",
+      "source_name": "Dr Pal Podcast Playlist",
+      "url": "https://www.youtube.com/watch?v=tvJy6kKCXKg",
+      "status": "done",
+      "file": "episodes/dr-pal/trauma-sex-marriage-conversations-we-need-to-have-dr-pal-ft-sex-therap-tvJy6kKCXKg.md",
+      "collected": "2026-12-16"
+    },
     {
       "id": "lCqfy4-J9cY",
       "title": "Diabetes Epidemic in India: Hidden Fat, Genetics & Things You Must Know!",

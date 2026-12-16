@@ -1,13 +1,14 @@
 # Index — Doctor Health Podcast Library
 
-**372 of 374 episodes collected** · Updated 2026-11-25
+**373 of 375 episodes collected** · Updated 2026-12-16
 
-- Dr Pal Podcast Playlist: 102 / 102 done
+- Dr Pal Podcast Playlist: 103 / 103 done
 - Raj Shamani (health): 104 / 105 done
 - The Diary Of A CEO (health): 166 / 167 done
 
 ## Dr Pal Podcast Playlist
 
+- ✅ [Trauma, Sex & Marriage: Conversations We Need to Have | Dr Pal ft. Sex Therapist Neha Bhat](episodes/dr-pal/trauma-sex-marriage-conversations-we-need-to-have-dr-pal-ft-sex-therap-tvJy6kKCXKg.md) — [YouTube](https://www.youtube.com/watch?v=tvJy6kKCXKg)
 - ✅ [Diabetes Epidemic in India: Hidden Fat, Genetics & Things You Must Know!](episodes/dr-pal/diabetes-epidemic-in-india-hidden-fat-genetics-things-you-must-know-lCqfy4-J9cY.md) — [YouTube](https://www.youtube.com/watch?v=lCqfy4-J9cY)
 - ✅ [What Shark Tank Didn't Show You about Prathamesh | Dr. Pal Manickam](episodes/dr-pal/what-shark-tank-didn-t-show-you-about-prathamesh-grHHz3tJXac.md) — [YouTube](https://www.youtube.com/watch?v=grHHz3tJXac)
 - ✅ [Vaginal Discharge: What’s Normal & When Should You See a Doctor? | Dr.Cuterus](episodes/dr-pal/vaginal-discharge-what-s-normal-when-should-you-see-a-doctor-So8nkaAnCCg.md) — [YouTube](https://www.youtube.com/watch?v=So8nkaAnCCg)
