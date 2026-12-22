@@ -30,7 +30,8 @@
   "JCTb3QSrGMQ",
   "cq_sc-4EQ3Y",
   "D3Fekckw9S0",
-  "qqabbfk9wV8"
+  "qqabbfk9wV8",
+  "kMtAz30M_L4"
  ],
  "episodes": [
   {
@@ -342,6 +343,16 @@
    "number": 31,
    "source_video_id": "qqabbfk9wV8",
    "title": "Thirty Plants a Week \u2014 Dr Will Bulsiewicz on Your Gut Microbiome"
+  },
+  {
+   "audio": "podcast/episodes/ep032-bones-are-a-bank-account-dr-pal.mp3",
+   "audio_url": "https://muse.ai/podcasts/media/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e/ep-d359bb39-f671-4072-b1ce-45d6a90f6507.mp3",
+   "date": "2026-12-22",
+   "duration_secs": 328,
+   "notes": "podcast/episodes/ep032-bones-are-a-bank-account-dr-pal.md",
+   "number": 32,
+   "source_video_id": "kMtAz30M_L4",
+   "title": "Bones Are a Bank Account \u2014 Bone Health, Back Pain and Knees (Dr Pal)"
   }
  ],
  "feed_format": "Daily AI Drop pattern: repo feed.xml enclosures use muse.ai media URLs; registry in podcast/episodes.json",
@@ -357,7 +368,7 @@
  ],
  "muse_feed_id": "b60b1ed2-543c-4352-b959-023166e8181e",
  "muse_feed_url": "https://muse.ai/podcasts/feed/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e",
- "next_episode_number": 32,
+ "next_episode_number": 33,
  "series": "Health Tidbits",
  "series_id": "health-tidbits-daily",
  "target_minutes": "4-5"
