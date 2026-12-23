@@ -1,12 +1,22 @@
 {
-  "generated": "2026-12-16",
-  "total": 375,
+  "generated": "2026-12-23",
+  "total": 376,
   "counts": {
-    "dr-pal": 103,
+    "dr-pal": 104,
     "raj-shamani": 105,
     "diary-of-a-ceo": 167
   },
   "episodes": [
+    {
+      "id": "st4WPnwBSqE",
+      "title": "Stress, Sleep & Social Media: What Are We Doing to Our BRAIN? | Dr. Ravi Sharma",
+      "source": "dr-pal",
+      "source_name": "Dr Pal Podcast Playlist",
+      "url": "https://www.youtube.com/watch?v=st4WPnwBSqE",
+      "status": "done",
+      "file": "episodes/dr-pal/stress-sleep-social-media-what-are-we-doing-to-our-brain-dr-ravi-sha-st4WPnwBSqE.md",
+      "collected": "2026-12-23"
+    },
     {
       "id": "tvJy6kKCXKg",
       "title": "Trauma, Sex & Marriage: Conversations We Need to Have | Dr Pal ft. Sex Therapist Neha Bhat",
