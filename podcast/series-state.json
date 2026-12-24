@@ -32,7 +32,8 @@
   "D3Fekckw9S0",
   "qqabbfk9wV8",
   "kMtAz30M_L4",
-  "4Vz6L8B73i4"
+  "4Vz6L8B73i4",
+  "0t_DD5568RA"
  ],
  "episodes": [
   {
@@ -364,6 +365,16 @@
    "number": 33,
    "source_video_id": "4Vz6L8B73i4",
    "title": "Park Your Phone \u2014 Dr Sahar Yousef on Focus and Memory"
+  },
+  {
+   "audio": "podcast/episodes/ep034-alzheimers-starts-in-your-thirties-louisa.mp3",
+   "audio_url": "https://muse.ai/podcasts/media/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e/ep-ad4416d9-06fd-46fe-99d5-1ef43714c199.mp3",
+   "date": "2026-12-24",
+   "duration_secs": 281,
+   "notes": "podcast/episodes/ep034-alzheimers-starts-in-your-thirties-louisa.md",
+   "number": 34,
+   "source_video_id": "0t_DD5568RA",
+   "title": "Alzheimer's Starts in Your Thirties \u2014 Louisa on Sleep, Estrogen and Hard Exercise"
   }
  ],
  "feed_format": "Daily AI Drop pattern: repo feed.xml enclosures use muse.ai media URLs; registry in podcast/episodes.json",
@@ -379,7 +390,7 @@
  ],
  "muse_feed_id": "b60b1ed2-543c-4352-b959-023166e8181e",
  "muse_feed_url": "https://muse.ai/podcasts/feed/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e",
- "next_episode_number": 34,
+ "next_episode_number": 35,
  "series": "Health Tidbits",
  "series_id": "health-tidbits-daily",
  "target_minutes": "4-5"
