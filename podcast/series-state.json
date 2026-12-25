@@ -33,7 +33,8 @@
   "qqabbfk9wV8",
   "kMtAz30M_L4",
   "4Vz6L8B73i4",
-  "0t_DD5568RA"
+  "0t_DD5568RA",
+  "st4WPnwBSqE"
  ],
  "episodes": [
   {
@@ -375,6 +376,16 @@
    "number": 34,
    "source_video_id": "0t_DD5568RA",
    "title": "Alzheimer's Starts in Your Thirties \u2014 Louisa on Sleep, Estrogen and Hard Exercise"
+  },
+  {
+   "audio": "podcast/episodes/ep035-comparisonitis-aging-your-brain-dr-ravi-sharma.mp3",
+   "audio_url": "https://muse.ai/podcasts/media/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e/ep-41a079d2-fa7f-4c85-ab18-4e2e4d8be3b4.mp3",
+   "date": "2026-12-25",
+   "duration_secs": 285,
+   "notes": "podcast/episodes/ep035-comparisonitis-aging-your-brain-dr-ravi-sharma.md",
+   "number": 35,
+   "source_video_id": "st4WPnwBSqE",
+   "title": "Comparisonitis Is Aging Your Brain \u2014 Dr Ravi Sharma on Stress, Sleep and Social Media"
   }
  ],
  "feed_format": "Daily AI Drop pattern: repo feed.xml enclosures use muse.ai media URLs; registry in podcast/episodes.json",
@@ -390,7 +401,7 @@
  ],
  "muse_feed_id": "b60b1ed2-543c-4352-b959-023166e8181e",
  "muse_feed_url": "https://muse.ai/podcasts/feed/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e",
- "next_episode_number": 35,
+ "next_episode_number": 36,
  "series": "Health Tidbits",
  "series_id": "health-tidbits-daily",
  "target_minutes": "4-5"
