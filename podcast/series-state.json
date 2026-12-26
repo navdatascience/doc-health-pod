@@ -34,7 +34,8 @@
   "kMtAz30M_L4",
   "4Vz6L8B73i4",
   "0t_DD5568RA",
-  "st4WPnwBSqE"
+  "st4WPnwBSqE",
+  "eOFLyP5SOEQ"
  ],
  "episodes": [
   {
@@ -386,6 +387,16 @@
    "number": 35,
    "source_video_id": "st4WPnwBSqE",
    "title": "Comparisonitis Is Aging Your Brain \u2014 Dr Ravi Sharma on Stress, Sleep and Social Media"
+  },
+  {
+   "audio": "podcast/episodes/ep036-managed-is-not-cured-deepak-sahni.mp3",
+   "audio_url": "https://muse.ai/podcasts/media/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e/ep-d7b585de-4a2b-44fb-8811-3cb0158dd163.mp3",
+   "date": "2026-12-26",
+   "duration_secs": 282,
+   "notes": "podcast/episodes/ep036-managed-is-not-cured-deepak-sahni.md",
+   "number": 36,
+   "source_video_id": "eOFLyP5SOEQ",
+   "title": "Managed Is Not Cured \u2014 Deepak Sahni on Diabetes, Gut and Root Causes"
   }
  ],
  "feed_format": "Daily AI Drop pattern: repo feed.xml enclosures use muse.ai media URLs; registry in podcast/episodes.json",
@@ -401,7 +412,7 @@
  ],
  "muse_feed_id": "b60b1ed2-543c-4352-b959-023166e8181e",
  "muse_feed_url": "https://muse.ai/podcasts/feed/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e",
- "next_episode_number": 36,
+ "next_episode_number": 37,
  "series": "Health Tidbits",
  "series_id": "health-tidbits-daily",
  "target_minutes": "4-5"
