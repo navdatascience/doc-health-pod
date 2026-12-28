@@ -36,7 +36,8 @@
   "0t_DD5568RA",
   "st4WPnwBSqE",
   "eOFLyP5SOEQ",
-  "2j3T4oYJPfI"
+  "2j3T4oYJPfI",
+  "Evt_Mm5bwpU"
  ],
  "episodes": [
   {
@@ -408,6 +409,16 @@
    "number": 37,
    "source_video_id": "2j3T4oYJPfI",
    "title": "Muscle Is the Organ of Longevity \u2014 Dr Gabrielle Lyon on Strength and Protein"
+  },
+  {
+   "audio": "podcast/episodes/ep038-young-hearts-old-habits-dr-anup.mp3",
+   "audio_url": "https://muse.ai/podcasts/media/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e/ep-7a60874c-1db8-4fec-88c7-08eda69578f3.mp3",
+   "date": "2026-12-28",
+   "duration_secs": 279,
+   "notes": "podcast/episodes/ep038-young-hearts-old-habits-dr-anup.md",
+   "number": 38,
+   "source_video_id": "Evt_Mm5bwpU",
+   "title": "Young Hearts, Old Habits \u2014 Dr Anup on Heart Attacks in the Young"
   }
  ],
  "feed_format": "Daily AI Drop pattern: repo feed.xml enclosures use muse.ai media URLs; registry in podcast/episodes.json",
@@ -423,7 +434,7 @@
  ],
  "muse_feed_id": "b60b1ed2-543c-4352-b959-023166e8181e",
  "muse_feed_url": "https://muse.ai/podcasts/feed/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e",
- "next_episode_number": 38,
+ "next_episode_number": 39,
  "series": "Health Tidbits",
  "series_id": "health-tidbits-daily",
  "target_minutes": "4-5"
