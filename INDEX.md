@@ -1,10 +1,10 @@
 # Index — Doctor Health Podcast Library
 
-**374 of 376 episodes collected** · Updated 2026-12-23
+**375 of 377 episodes collected** · Updated 2026-12-30
 
 - Dr Pal Podcast Playlist: 104 / 104 done
 - Raj Shamani (health): 104 / 105 done
-- The Diary Of A CEO (health): 166 / 167 done
+- The Diary Of A CEO (health): 167 / 168 done
 
 ## Dr Pal Podcast Playlist
 
@@ -223,6 +223,7 @@
 
 ## The Diary Of A CEO — health episodes
 
+- ✅ [There's A Hidden Switch Inside You That Ignites Right Before Death! | Dr Anna Lembke](episodes/diary-of-a-ceo/there-s-a-hidden-switch-inside-you-that-ignites-right-before-death-dr-IxI3B_XdulQ.md) — [YouTube](https://www.youtube.com/watch?v=IxI3B_XdulQ)
 - ✅ [The Brain Doctor That Figured Out The Cause Of Dementia - Dr. David Perlmutter](episodes/diary-of-a-ceo/the-brain-doctor-that-figured-out-the-cause-of-dementia-dr-david-perlm-FRoQOzZRcpw.md) — [YouTube](https://www.youtube.com/watch?v=FRoQOzZRcpw)
 - ✅ [Phone Addiction Scientist: Doing This Gives You An Hour Back Every Day! | Dr Sahar Yousef](episodes/diary-of-a-ceo/phone-addiction-scientist-doing-this-gives-you-an-hour-back-every-day-yePLuwL3FbM.md) — [YouTube](https://www.youtube.com/watch?v=yePLuwL3FbM)
 - ✅ [Andrew Huberman: The Real Reason You Can't Get Deep Sleep & Wake Up Exhausted](episodes/diary-of-a-ceo/andrew-huberman-the-real-reason-you-can-t-get-deep-sleep-wake-up-exhau-MGxcosNuC8k.md) — [YouTube](https://www.youtube.com/watch?v=MGxcosNuC8k)
