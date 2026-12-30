@@ -38,7 +38,8 @@
   "eOFLyP5SOEQ",
   "2j3T4oYJPfI",
   "Evt_Mm5bwpU",
-  "d6mAi5kHsxc"
+  "d6mAi5kHsxc",
+  "BbGv7GTbRN8"
  ],
  "episodes": [
   {
@@ -430,6 +431,16 @@
    "number": 39,
    "source_video_id": "d6mAi5kHsxc",
    "title": "Sweat, Clean, Connect \u2014 Scott Galloway on Escaping a Dark Place"
+  },
+  {
+   "audio": "podcast/episodes/ep040-when-your-brain-forgets-how-to-sleep-dr-stasha-gominak.mp3",
+   "audio_url": "https://muse.ai/podcasts/media/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e/ep-fd2a14df-db8b-4755-86a2-da773e470b5f.mp3",
+   "date": "2026-12-30",
+   "duration_secs": 304,
+   "notes": "podcast/episodes/ep040-when-your-brain-forgets-how-to-sleep-dr-stasha-gominak.md",
+   "number": 40,
+   "source_video_id": "BbGv7GTbRN8",
+   "title": "When Your Brain Forgets How to Sleep \u2014 Dr Stasha Gominak on Vitamin D"
   }
  ],
  "feed_format": "Daily AI Drop pattern: repo feed.xml enclosures use muse.ai media URLs; registry in podcast/episodes.json",
@@ -445,7 +456,7 @@
  ],
  "muse_feed_id": "b60b1ed2-543c-4352-b959-023166e8181e",
  "muse_feed_url": "https://muse.ai/podcasts/feed/650408721490907/b60b1ed2-543c-4352-b959-023166e8181e",
- "next_episode_number": 40,
+ "next_episode_number": 41,
  "series": "Health Tidbits",
  "series_id": "health-tidbits-daily",
  "target_minutes": "4-5"
